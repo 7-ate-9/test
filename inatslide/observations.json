@@ -1,9 +1,24 @@
 {
-  "last_updated": "2026-12-03T06:06:57.893253",
+  "last_updated": "2026-12-04T14:15:20.016205",
   "source": "iNaturalist",
   "taxon_id": "551307",
   "count": 30,
   "observations": [
+    {
+      "id": 418398443,
+      "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/770863899/large.jpg",
+      "species_common": "Sand Tiger Shark",
+      "species_scientific": "Carcharias taurus",
+      "observer": "Oscar Brea",
+      "observer_login": "oscarbd",
+      "date": "2024-01-06 09:46:00",
+      "location": "Sud\u00e1frica",
+      "license_code": "cc-by-nc",
+      "license_name": "CC BY-NC",
+      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "obs_url": "https://www.inaturalist.org/observations/418398443",
+      "quality_grade": "research"
+    },
     {
       "id": 418203297,
       "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/770471012/large.jpg",
@@ -350,6 +365,21 @@
       "quality_grade": "research"
     },
     {
+      "id": 416092440,
+      "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/766248236/large.jpg",
+      "species_common": "Blacktip Reef Shark",
+      "species_scientific": "Carcharhinus melanopterus",
+      "observer": "",
+      "observer_login": "fish5677",
+      "date": "2026-11-21 14:39:48",
+      "location": "Location obscured",
+      "license_code": "cc-by-nc",
+      "license_name": "CC BY-NC",
+      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "obs_url": "https://www.inaturalist.org/observations/416092440",
+      "quality_grade": "research"
+    },
+    {
       "id": 416071445,
       "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/766206011/large.jpg",
       "species_common": "Tawny Nurse Shark",
@@ -422,36 +452,6 @@
       "license_name": "CC BY-NC-ND",
       "license_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
       "obs_url": "https://www.inaturalist.org/observations/415935122",
-      "quality_grade": "research"
-    },
-    {
-      "id": 415935113,
-      "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/765938171/large.jpg",
-      "species_common": "Angelshark",
-      "species_scientific": "Squatina squatina",
-      "observer": "Susanne Spindler",
-      "observer_login": "susannespider",
-      "date": "2026/11/20 12:18 PM",
-      "location": "Las Palmas, ES-CN, ES",
-      "license_code": "cc-by-nc-nd",
-      "license_name": "CC BY-NC-ND",
-      "license_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
-      "obs_url": "https://www.inaturalist.org/observations/415935113",
-      "quality_grade": "research"
-    },
-    {
-      "id": 415864319,
-      "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/765808388/large.jpg",
-      "species_common": "Angelshark",
-      "species_scientific": "Squatina squatina",
-      "observer": "Dennis Rabeling",
-      "observer_login": "dennisthediver",
-      "date": "2026/11/19 1:07 PM",
-      "location": "Las Palmas, ES-CN, ES",
-      "license_code": "cc-by-nc-nd",
-      "license_name": "CC BY-NC-ND",
-      "license_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
-      "obs_url": "https://www.inaturalist.org/observations/415864319",
       "quality_grade": "research"
     }
   ]
