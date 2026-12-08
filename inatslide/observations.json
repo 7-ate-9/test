@@ -1,9 +1,39 @@
 {
-  "last_updated": "2026-12-07T18:20:13.924265",
+  "last_updated": "2026-12-08T17:35:28.040627",
   "source": "iNaturalist",
   "taxon_id": "551307",
   "count": 30,
   "observations": [
+    {
+      "id": 419257771,
+      "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/772617229/large.jpg",
+      "species_common": "Whale Shark",
+      "species_scientific": "Rhincodon typus",
+      "observer": "Fanny Roux",
+      "observer_login": "fanny_roux",
+      "date": "2025-05-18 12:35:10",
+      "location": "Western Australia, AU",
+      "license_code": "cc-by-nc",
+      "license_name": "CC BY-NC",
+      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "obs_url": "https://www.inaturalist.org/observations/419257771",
+      "quality_grade": "research"
+    },
+    {
+      "id": 419216105,
+      "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/772532478/large.jpg",
+      "species_common": "Scalloped Hammerhead",
+      "species_scientific": "Sphyrna lewini",
+      "observer": "Jung Hoon Park",
+      "observer_login": "hxxnoo",
+      "date": "2024-04-16 21:41:25",
+      "location": "Santa Cruz, EC-GA, EC",
+      "license_code": "cc-by-nc",
+      "license_name": "CC BY-NC",
+      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "obs_url": "https://www.inaturalist.org/observations/419216105",
+      "quality_grade": "research"
+    },
     {
       "id": 419137786,
       "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/772367612/large.jpg",
@@ -17,7 +47,7 @@
       "license_name": "CC BY-NC",
       "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
       "obs_url": "https://www.inaturalist.org/observations/419137786",
-      "quality_grade": "needs_id"
+      "quality_grade": "research"
     },
     {
       "id": 419137369,
@@ -32,7 +62,7 @@
       "license_name": "CC BY-NC-ND",
       "license_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
       "obs_url": "https://www.inaturalist.org/observations/419137369",
-      "quality_grade": "needs_id"
+      "quality_grade": "research"
     },
     {
       "id": 419137342,
@@ -47,7 +77,7 @@
       "license_name": "CC BY-NC-ND",
       "license_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
       "obs_url": "https://www.inaturalist.org/observations/419137342",
-      "quality_grade": "needs_id"
+      "quality_grade": "research"
     },
     {
       "id": 419086912,
@@ -422,36 +452,6 @@
       "license_name": "CC BY-NC",
       "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
       "obs_url": "https://www.inaturalist.org/observations/416731322",
-      "quality_grade": "research"
-    },
-    {
-      "id": 416491060,
-      "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/767042390/large.jpg",
-      "species_common": "Common Blacktip Shark",
-      "species_scientific": "Carcharhinus limbatus",
-      "observer": "Sam Kieschnick",
-      "observer_login": "sambiology",
-      "date": "2026/11/22 1:25 PM",
-      "location": "United States",
-      "license_code": "cc-by",
-      "license_name": "CC BY",
-      "license_url": "https://creativecommons.org/licenses/by/4.0/",
-      "obs_url": "https://www.inaturalist.org/observations/416491060",
-      "quality_grade": "research"
-    },
-    {
-      "id": 416359946,
-      "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/766782030/large.jpg",
-      "species_common": "Angelshark",
-      "species_scientific": "Squatina squatina",
-      "observer": "Dennis Rabeling",
-      "observer_login": "dennisthediver",
-      "date": "2026/11/21 8:55 PM",
-      "location": "Las Palmas, ES-CN, ES",
-      "license_code": "cc-by-nc-nd",
-      "license_name": "CC BY-NC-ND",
-      "license_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
-      "obs_url": "https://www.inaturalist.org/observations/416359946",
       "quality_grade": "research"
     }
   ]
