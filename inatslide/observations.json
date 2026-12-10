@@ -1,9 +1,39 @@
 {
-  "last_updated": "2026-12-09T19:53:38.524197",
+  "last_updated": "2026-12-10T21:54:31.506226",
   "source": "iNaturalist",
   "taxon_id": "551307",
   "count": 30,
   "observations": [
+    {
+      "id": 419515460,
+      "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/773148558/large.jpg",
+      "species_common": "Tawny Nurse Shark",
+      "species_scientific": "Nebrius ferrugineus",
+      "observer": "",
+      "observer_login": "helensykes",
+      "date": "2026/11/08 12:15 PM",
+      "location": "Fiji",
+      "license_code": "cc-by-nc",
+      "license_name": "CC BY-NC",
+      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "obs_url": "https://www.inaturalist.org/observations/419515460",
+      "quality_grade": "research"
+    },
+    {
+      "id": 419498151,
+      "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/773113720/large.jpg",
+      "species_common": "Blacktip Reef Shark",
+      "species_scientific": "Carcharhinus melanopterus",
+      "observer": "",
+      "observer_login": "helensykes",
+      "date": "2026/12/07 8:41 AM",
+      "location": "Ba, FJ-W, FJ",
+      "license_code": "cc-by-nc",
+      "license_name": "CC BY-NC",
+      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "obs_url": "https://www.inaturalist.org/observations/419498151",
+      "quality_grade": "research"
+    },
     {
       "id": 419289392,
       "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/772677161/large.jpg",
@@ -80,26 +110,11 @@
       "quality_grade": "research"
     },
     {
-      "id": 419216105,
-      "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/772532478/large.jpg",
-      "species_common": "Scalloped Hammerhead",
-      "species_scientific": "Sphyrna lewini",
-      "observer": "Jung Hoon Park",
-      "observer_login": "hxxnoo",
-      "date": "2024-04-16 21:41:25",
-      "location": "Santa Cruz, EC-GA, EC",
-      "license_code": "cc-by-nc",
-      "license_name": "CC BY-NC",
-      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
-      "obs_url": "https://www.inaturalist.org/observations/419216105",
-      "quality_grade": "research"
-    },
-    {
       "id": 419137786,
       "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/772367612/large.jpg",
       "species_common": "Angelshark",
       "species_scientific": "Squatina squatina",
-      "observer": null,
+      "observer": "",
       "observer_login": "elsleijtenhelmons",
       "date": "2026-12-07",
       "location": "Las Palmas, ES-CN, ES",
@@ -152,6 +167,21 @@
       "license_name": "CC BY-NC",
       "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
       "obs_url": "https://www.inaturalist.org/observations/419086912",
+      "quality_grade": "needs_id"
+    },
+    {
+      "id": 419066898,
+      "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/772220788/large.jpg",
+      "species_common": "Hammerhead Sharks",
+      "species_scientific": "Sphyrna",
+      "observer": null,
+      "observer_login": "amanitafaery",
+      "date": "2026-12-05 09:45:00+08:00",
+      "location": "Western Australia, AU",
+      "license_code": "cc-by-nc",
+      "license_name": "CC BY-NC",
+      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "obs_url": "https://www.inaturalist.org/observations/419066898",
       "quality_grade": "needs_id"
     },
     {
@@ -422,36 +452,6 @@
       "license_name": "CC BY-NC",
       "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
       "obs_url": "https://www.inaturalist.org/observations/417184613",
-      "quality_grade": "research"
-    },
-    {
-      "id": 417076215,
-      "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/768218661/large.jpg",
-      "species_common": "Bull Shark",
-      "species_scientific": "Carcharhinus leucas",
-      "observer": "JIN Pin-Tsen",
-      "observer_login": "islander_iskander",
-      "date": "2026-11-26 11:56:47-05:00",
-      "location": "Monroe County, US-FL, US",
-      "license_code": "cc-by-nc",
-      "license_name": "CC BY-NC",
-      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
-      "obs_url": "https://www.inaturalist.org/observations/417076215",
-      "quality_grade": "research"
-    },
-    {
-      "id": 417046592,
-      "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/768159267/large.jpg",
-      "species_common": "Kitefin Shark",
-      "species_scientific": "Dalatias licha",
-      "observer": "",
-      "observer_login": "sven_bwi",
-      "date": "2025-05-08 06:42:27",
-      "location": "Location obscured",
-      "license_code": "cc-by-nc",
-      "license_name": "CC BY-NC",
-      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
-      "obs_url": "https://www.inaturalist.org/observations/417046592",
       "quality_grade": "research"
     }
   ]
