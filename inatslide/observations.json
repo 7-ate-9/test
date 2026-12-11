@@ -1,9 +1,39 @@
 {
-  "last_updated": "2026-12-10T21:54:31.506226",
+  "last_updated": "2026-12-11T22:48:00.948594",
   "source": "iNaturalist",
   "taxon_id": "551307",
   "count": 30,
   "observations": [
+    {
+      "id": 419650487,
+      "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/773419182/large.jpg",
+      "species_common": "Smalltooth Cookiecutter Shark",
+      "species_scientific": "Isistius brasiliensis",
+      "observer": null,
+      "observer_login": "barnydillarstone",
+      "date": "2025/11/04 11:00 AM",
+      "location": "North East Bali",
+      "license_code": "cc-by-nc",
+      "license_name": "CC BY-NC",
+      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "obs_url": "https://www.inaturalist.org/observations/419650487",
+      "quality_grade": "research"
+    },
+    {
+      "id": 419584692,
+      "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/773290047/large.jpg",
+      "species_common": "Spotted Houndshark",
+      "species_scientific": "Triakis maculata",
+      "observer": "Douglas Klug",
+      "observer_login": "divindk",
+      "date": "2026/03/16 7:18 AM",
+      "location": "Isabela, EC-GA, EC",
+      "license_code": "cc-by-nc",
+      "license_name": "CC BY-NC",
+      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "obs_url": "https://www.inaturalist.org/observations/419584692",
+      "quality_grade": "research"
+    },
     {
       "id": 419515460,
       "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/773148558/large.jpg",
@@ -422,36 +452,6 @@
       "license_name": "CC BY-NC-ND",
       "license_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
       "obs_url": "https://www.inaturalist.org/observations/417257652",
-      "quality_grade": "research"
-    },
-    {
-      "id": 417214497,
-      "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/768492969/large.jpg",
-      "species_common": "Pyjama Shark",
-      "species_scientific": "Poroderma africanum",
-      "observer": "Lauren Abrahams",
-      "observer_login": "lauren4768",
-      "date": "2026-11-27 09:42:14",
-      "location": "Western Cape, ZA",
-      "license_code": "cc-by-nc",
-      "license_name": "CC BY-NC",
-      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
-      "obs_url": "https://www.inaturalist.org/observations/417214497",
-      "quality_grade": "research"
-    },
-    {
-      "id": 417184613,
-      "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/768436503/large.jpg",
-      "species_common": "Gummy Shark",
-      "species_scientific": "Mustelus antarcticus",
-      "observer": "Nicol\u00f2 Palumbo",
-      "observer_login": "travelling_fisherman",
-      "date": "2026-11-26 23:17:47",
-      "location": "AU",
-      "license_code": "cc-by-nc",
-      "license_name": "CC BY-NC",
-      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
-      "obs_url": "https://www.inaturalist.org/observations/417184613",
       "quality_grade": "research"
     }
   ]
