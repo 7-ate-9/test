@@ -1,9 +1,24 @@
 {
-  "last_updated": "2026-12-15T00:21:50.284734",
+  "last_updated": "2026-12-16T01:51:28.565934",
   "source": "iNaturalist",
   "taxon_id": "551307",
   "count": 30,
   "observations": [
+    {
+      "id": 420273629,
+      "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/774698031/large.jpg",
+      "species_common": "Whitetip Reef Shark",
+      "species_scientific": "Triaenodon obesus",
+      "observer": "Guy Skillen",
+      "observer_login": "guy_skillen",
+      "date": "2018/04/18 10:30 AM",
+      "location": "Ningaloo, AU-WA-EX, AU-WA, AU",
+      "license_code": "cc-by-nc",
+      "license_name": "CC BY-NC",
+      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "obs_url": "https://www.inaturalist.org/observations/420273629",
+      "quality_grade": "research"
+    },
     {
       "id": 420214059,
       "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/774569722/large.jpg",
@@ -47,6 +62,21 @@
       "license_name": "CC BY-NC-ND",
       "license_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
       "obs_url": "https://www.inaturalist.org/observations/420214023",
+      "quality_grade": "research"
+    },
+    {
+      "id": 420200329,
+      "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/774543693/large.jpg",
+      "species_common": "North Pacific Spiny Dogfish",
+      "species_scientific": "Squalus suckleyi",
+      "observer": "Bryan Sarauer",
+      "observer_login": "bryansarauer",
+      "date": "2025/07/08 11:08 AM",
+      "location": "Comox-Strathcona, British Columbia, Canada",
+      "license_code": "cc-by-nc",
+      "license_name": "CC BY-NC",
+      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "obs_url": "https://www.inaturalist.org/observations/420200329",
       "quality_grade": "research"
     },
     {
@@ -260,6 +290,21 @@
       "quality_grade": "research"
     },
     {
+      "id": 419772980,
+      "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/773669527/large.jpg",
+      "species_common": "Common Blacktip Shark",
+      "species_scientific": "Carcharhinus limbatus",
+      "observer": "Hudsun Fillers",
+      "observer_login": "concavenator07",
+      "date": "2026-12-11 19:04:29-05:00",
+      "location": "Florida, US",
+      "license_code": "cc-by-nc",
+      "license_name": "CC BY-NC",
+      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "obs_url": "https://www.inaturalist.org/observations/419772980",
+      "quality_grade": "research"
+    },
+    {
       "id": 419650487,
       "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/773419182/large.jpg",
       "species_common": "Smalltooth Cookiecutter Shark",
@@ -407,51 +452,6 @@
       "license_name": "CC BY",
       "license_url": "https://creativecommons.org/licenses/by/4.0/",
       "obs_url": "https://www.inaturalist.org/observations/419192249",
-      "quality_grade": "research"
-    },
-    {
-      "id": 419137786,
-      "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/772367612/large.jpg",
-      "species_common": "Angelshark",
-      "species_scientific": "Squatina squatina",
-      "observer": "",
-      "observer_login": "elsleijtenhelmons",
-      "date": "2026-12-07",
-      "location": "Las Palmas, ES-CN, ES",
-      "license_code": "cc-by-nc",
-      "license_name": "CC BY-NC",
-      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
-      "obs_url": "https://www.inaturalist.org/observations/419137786",
-      "quality_grade": "research"
-    },
-    {
-      "id": 419137369,
-      "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/772365707/large.jpg",
-      "species_common": "Angelshark",
-      "species_scientific": "Squatina squatina",
-      "observer": "Dennis Rabeling",
-      "observer_login": "dennisthediver",
-      "date": "2026/12/07 11:38 AM",
-      "location": "Las Palmas, ES-CN, ES",
-      "license_code": "cc-by-nc-nd",
-      "license_name": "CC BY-NC-ND",
-      "license_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
-      "obs_url": "https://www.inaturalist.org/observations/419137369",
-      "quality_grade": "research"
-    },
-    {
-      "id": 419137342,
-      "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/772365348/large.jpg",
-      "species_common": "Angelshark",
-      "species_scientific": "Squatina squatina",
-      "observer": "Dennis Rabeling",
-      "observer_login": "dennisthediver",
-      "date": "2026/12/07 11:13 AM",
-      "location": "Las Palmas, ES-CN, ES",
-      "license_code": "cc-by-nc-nd",
-      "license_name": "CC BY-NC-ND",
-      "license_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
-      "obs_url": "https://www.inaturalist.org/observations/419137342",
       "quality_grade": "research"
     }
   ]
