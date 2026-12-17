@@ -1,9 +1,39 @@
 {
-  "last_updated": "2026-12-16T16:38:57.032873",
+  "last_updated": "2026-12-17T12:17:08.353060",
   "source": "iNaturalist",
   "taxon_id": "551307",
   "count": 30,
   "observations": [
+    {
+      "id": 420590280,
+      "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/775318470/large.jpg",
+      "species_common": "Blacktip Reef Shark",
+      "species_scientific": "Carcharhinus melanopterus",
+      "observer": null,
+      "observer_login": "geelong-nature-nerd",
+      "date": "2026-12-17 17:11:04+08:00",
+      "location": "Nusa Tenggara Timur, ID",
+      "license_code": "cc-by-nc",
+      "license_name": "CC BY-NC",
+      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "obs_url": "https://www.inaturalist.org/observations/420590280",
+      "quality_grade": "research"
+    },
+    {
+      "id": 420543140,
+      "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/775227401/large.jpg",
+      "species_common": "Black-spotted Catshark",
+      "species_scientific": "Aulohalaelurus labiosus",
+      "observer": "Nigel Marsh",
+      "observer_login": "nigelmarsh",
+      "date": "2026/12/13 12:39 PM",
+      "location": "Busselton WA 6280, Australia",
+      "license_code": "cc-by-nc",
+      "license_name": "CC BY-NC",
+      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "obs_url": "https://www.inaturalist.org/observations/420543140",
+      "quality_grade": "research"
+    },
     {
       "id": 420273629,
       "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/774698031/large.jpg",
@@ -17,6 +47,21 @@
       "license_name": "CC BY-NC",
       "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
       "obs_url": "https://www.inaturalist.org/observations/420273629",
+      "quality_grade": "research"
+    },
+    {
+      "id": 420234369,
+      "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/774603589/large.jpg",
+      "species_common": "Blacknose Shark",
+      "species_scientific": "Carcharhinus acronotus",
+      "observer": "Joshua Johnson",
+      "observer_login": "joshuajohnsonjr",
+      "date": "2024/09/18 10:20 AM",
+      "location": "South Carolina, US",
+      "license_code": "cc-by",
+      "license_name": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "obs_url": "https://www.inaturalist.org/observations/420234369",
       "quality_grade": "research"
     },
     {
@@ -407,51 +452,6 @@
       "license_name": "CC BY-NC-ND",
       "license_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
       "obs_url": "https://www.inaturalist.org/observations/419289385",
-      "quality_grade": "research"
-    },
-    {
-      "id": 419289376,
-      "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/772676961/large.jpg",
-      "species_common": "Angelshark",
-      "species_scientific": "Squatina squatina",
-      "observer": "Dennis Rabeling",
-      "observer_login": "dennisthediver",
-      "date": "2026/12/08 11:19 AM",
-      "location": "Las Palmas, ES-CN, ES",
-      "license_code": "cc-by-nc-nd",
-      "license_name": "CC BY-NC-ND",
-      "license_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
-      "obs_url": "https://www.inaturalist.org/observations/419289376",
-      "quality_grade": "research"
-    },
-    {
-      "id": 419257771,
-      "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/772617229/large.jpg",
-      "species_common": "Whale Shark",
-      "species_scientific": "Rhincodon typus",
-      "observer": "Fanny Roux",
-      "observer_login": "fanny_roux",
-      "date": "2025-05-18 12:35:10",
-      "location": "Western Australia, AU",
-      "license_code": "cc-by-nc",
-      "license_name": "CC BY-NC",
-      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
-      "obs_url": "https://www.inaturalist.org/observations/419257771",
-      "quality_grade": "research"
-    },
-    {
-      "id": 419192249,
-      "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/772478486/large.jpg",
-      "species_common": "Nurse Shark",
-      "species_scientific": "Ginglymostoma cirratum",
-      "observer": "Kathy Richardson",
-      "observer_login": "kbeza31979",
-      "date": "2026/12/04 12:18 PM",
-      "location": "Monroe County, FL, USA",
-      "license_code": "cc-by",
-      "license_name": "CC BY",
-      "license_url": "https://creativecommons.org/licenses/by/4.0/",
-      "obs_url": "https://www.inaturalist.org/observations/419192249",
       "quality_grade": "research"
     }
   ]
