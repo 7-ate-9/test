@@ -1,9 +1,69 @@
 {
-  "last_updated": "2026-12-18T11:55:47.524543",
+  "last_updated": "2026-12-19T11:26:13.679822",
   "source": "iNaturalist",
   "taxon_id": "551307",
   "count": 30,
   "observations": [
+    {
+      "id": 420850966,
+      "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/775862160/large.jpg",
+      "species_common": "Zebra Shark",
+      "species_scientific": "Stegostoma tigrinum",
+      "observer": "Tracy Olive",
+      "observer_login": "tracyolivebb",
+      "date": "2025/10/09 11:46 PM",
+      "location": "Miriam Vale, AU-QL, AU",
+      "license_code": "cc-by-nc",
+      "license_name": "CC BY-NC",
+      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "obs_url": "https://www.inaturalist.org/observations/420850966",
+      "quality_grade": "research"
+    },
+    {
+      "id": 420848159,
+      "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/775856058/large.jpg",
+      "species_common": "Port Jackson Shark",
+      "species_scientific": "Heterodontus portusjacksoni",
+      "observer": "Vicki",
+      "observer_login": "cockatoo89",
+      "date": "2026/12/19 3:45 PM",
+      "location": "Guerilla Bay NSW 2536, Australia",
+      "license_code": "cc-by-nc",
+      "license_name": "CC BY-NC",
+      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "obs_url": "https://www.inaturalist.org/observations/420848159",
+      "quality_grade": "research"
+    },
+    {
+      "id": 420814084,
+      "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/775785882/large.jpg",
+      "species_common": "North Pacific Spiny Dogfish",
+      "species_scientific": "Squalus suckleyi",
+      "observer": "",
+      "observer_login": "sophiakirklewski",
+      "date": "2017-08-04 16:01:01",
+      "location": "Kenai Peninsula Borough, AK, USA",
+      "license_code": "cc-by-nc",
+      "license_name": "CC BY-NC",
+      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "obs_url": "https://www.inaturalist.org/observations/420814084",
+      "quality_grade": "research"
+    },
+    {
+      "id": 420738362,
+      "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/775627507/large.jpg",
+      "species_common": "Angelshark",
+      "species_scientific": "Squatina squatina",
+      "observer": "Dennis Rabeling",
+      "observer_login": "dennisthediver",
+      "date": "2026/12/17 10:37 AM",
+      "location": "Las Palmas, ES-CN, ES",
+      "license_code": "cc-by-nc-nd",
+      "license_name": "CC BY-NC-ND",
+      "license_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+      "obs_url": "https://www.inaturalist.org/observations/420738362",
+      "quality_grade": "research"
+    },
     {
       "id": 420727953,
       "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/775604633/large.jpg",
@@ -17,7 +77,7 @@
       "license_name": "CC BY-NC-ND",
       "license_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
       "obs_url": "https://www.inaturalist.org/observations/420727953",
-      "quality_grade": "needs_id"
+      "quality_grade": "research"
     },
     {
       "id": 420727924,
@@ -32,7 +92,7 @@
       "license_name": "CC BY-NC-ND",
       "license_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
       "obs_url": "https://www.inaturalist.org/observations/420727924",
-      "quality_grade": "needs_id"
+      "quality_grade": "research"
     },
     {
       "id": 420727914,
@@ -47,7 +107,7 @@
       "license_name": "CC BY-NC-ND",
       "license_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
       "obs_url": "https://www.inaturalist.org/observations/420727914",
-      "quality_grade": "needs_id"
+      "quality_grade": "research"
     },
     {
       "id": 420727907,
@@ -62,7 +122,7 @@
       "license_name": "CC BY-NC-ND",
       "license_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
       "obs_url": "https://www.inaturalist.org/observations/420727907",
-      "quality_grade": "needs_id"
+      "quality_grade": "research"
     },
     {
       "id": 420727872,
@@ -77,7 +137,22 @@
       "license_name": "CC BY-NC-ND",
       "license_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
       "obs_url": "https://www.inaturalist.org/observations/420727872",
-      "quality_grade": "needs_id"
+      "quality_grade": "research"
+    },
+    {
+      "id": 420661306,
+      "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/775465129/large.jpg",
+      "species_common": "Angelshark",
+      "species_scientific": "Squatina squatina",
+      "observer": "",
+      "observer_login": "elsleijtenhelmons",
+      "date": "2026-12-17 20:45:15",
+      "location": "Las Palmas, ES-CN, ES",
+      "license_code": "cc-by-nc",
+      "license_name": "CC BY-NC",
+      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "obs_url": "https://www.inaturalist.org/observations/420661306",
+      "quality_grade": "research"
     },
     {
       "id": 420657563,
@@ -377,81 +452,6 @@
       "license_name": "CC BY-NC-ND",
       "license_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
       "obs_url": "https://www.inaturalist.org/observations/419893283",
-      "quality_grade": "research"
-    },
-    {
-      "id": 419893231,
-      "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/773911199/large.jpg",
-      "species_common": "Angelshark",
-      "species_scientific": "Squatina squatina",
-      "observer": "Dennis Rabeling",
-      "observer_login": "dennisthediver",
-      "date": "2026/12/12 9:57 AM",
-      "location": "Las Palmas, ES-CN, ES",
-      "license_code": "cc-by-nc-nd",
-      "license_name": "CC BY-NC-ND",
-      "license_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
-      "obs_url": "https://www.inaturalist.org/observations/419893231",
-      "quality_grade": "research"
-    },
-    {
-      "id": 419884215,
-      "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/773891085/large.jpg",
-      "species_common": "Angelshark",
-      "species_scientific": "Squatina squatina",
-      "observer": "Dennis Rabeling",
-      "observer_login": "dennisthediver",
-      "date": "2026/12/11 10:20 AM",
-      "location": "Las Palmas, ES-CN, ES",
-      "license_code": "cc-by-nc-nd",
-      "license_name": "CC BY-NC-ND",
-      "license_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
-      "obs_url": "https://www.inaturalist.org/observations/419884215",
-      "quality_grade": "research"
-    },
-    {
-      "id": 419869719,
-      "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/773864438/large.jpg",
-      "species_common": "Angelshark",
-      "species_scientific": "Squatina squatina",
-      "observer": "Dennis Rabeling",
-      "observer_login": "dennisthediver",
-      "date": "2026/12/10 7:21 PM",
-      "location": "Las Palmas, ES-CN, ES",
-      "license_code": "cc-by-nc-nd",
-      "license_name": "CC BY-NC-ND",
-      "license_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
-      "obs_url": "https://www.inaturalist.org/observations/419869719",
-      "quality_grade": "research"
-    },
-    {
-      "id": 419869677,
-      "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/773863992/large.jpg",
-      "species_common": "Angelshark",
-      "species_scientific": "Squatina squatina",
-      "observer": "Dennis Rabeling",
-      "observer_login": "dennisthediver",
-      "date": "2026/12/10 6:46 PM",
-      "location": "Las Palmas, ES-CN, ES",
-      "license_code": "cc-by-nc-nd",
-      "license_name": "CC BY-NC-ND",
-      "license_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
-      "obs_url": "https://www.inaturalist.org/observations/419869677",
-      "quality_grade": "research"
-    },
-    {
-      "id": 419839262,
-      "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/773803865/large.jpg",
-      "species_common": "Angelshark",
-      "species_scientific": "Squatina squatina",
-      "observer": "",
-      "observer_login": "elsleijtenhelmons",
-      "date": "2026-12-12",
-      "location": "Las Palmas, ES-CN, ES",
-      "license_code": "cc-by-nc",
-      "license_name": "CC BY-NC",
-      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
-      "obs_url": "https://www.inaturalist.org/observations/419839262",
       "quality_grade": "research"
     }
   ]
