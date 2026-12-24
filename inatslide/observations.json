@@ -1,9 +1,24 @@
 {
-  "last_updated": "2026-12-23T13:01:08.454666",
+  "last_updated": "2026-12-24T13:09:55.632532",
   "source": "iNaturalist",
   "taxon_id": "551307",
   "count": 30,
   "observations": [
+    {
+      "id": 421579090,
+      "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/777361066/large.jpg",
+      "species_common": "Bonnethead",
+      "species_scientific": "Sphyrna tiburo",
+      "observer": "Nicole MacKinnon",
+      "observer_login": "neexie",
+      "date": "2026/12/23 4:49 PM",
+      "location": "Pass-a-Grille Beach, St Pete Beach, FL 33706, USA",
+      "license_code": "cc-by-nc",
+      "license_name": "CC BY-NC",
+      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "obs_url": "https://www.inaturalist.org/observations/421579090",
+      "quality_grade": "research"
+    },
     {
       "id": 421449103,
       "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/777093320/large.jpg",
@@ -17,6 +32,21 @@
       "license_name": "CC BY-NC",
       "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
       "obs_url": "https://www.inaturalist.org/observations/421449103",
+      "quality_grade": "research"
+    },
+    {
+      "id": 421421156,
+      "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/777034752/large.jpg",
+      "species_common": "Shortfin Mako",
+      "species_scientific": "Isurus oxyrinchus",
+      "observer": "Matt Sadowski",
+      "observer_login": "sadowskimatt",
+      "date": "2008/11/02 10:01 AM",
+      "location": "Location obscured",
+      "license_code": "cc-by-nc-nd",
+      "license_name": "CC BY-NC-ND",
+      "license_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+      "obs_url": "https://www.inaturalist.org/observations/421421156",
       "quality_grade": "research"
     },
     {
@@ -422,36 +452,6 @@
       "license_name": "CC BY-NC-ND",
       "license_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
       "obs_url": "https://www.inaturalist.org/observations/420214059",
-      "quality_grade": "research"
-    },
-    {
-      "id": 420214039,
-      "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/774569567/large.jpg",
-      "species_common": "Angelshark",
-      "species_scientific": "Squatina squatina",
-      "observer": "Dennis Rabeling",
-      "observer_login": "dennisthediver",
-      "date": "2026/12/14 10:55 AM",
-      "location": "Las Palmas, ES-CN, ES",
-      "license_code": "cc-by-nc-nd",
-      "license_name": "CC BY-NC-ND",
-      "license_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
-      "obs_url": "https://www.inaturalist.org/observations/420214039",
-      "quality_grade": "research"
-    },
-    {
-      "id": 420214023,
-      "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/774569453/large.jpg",
-      "species_common": "Angelshark",
-      "species_scientific": "Squatina squatina",
-      "observer": "Dennis Rabeling",
-      "observer_login": "dennisthediver",
-      "date": "2026/12/14 10:21 AM",
-      "location": "Las Palmas, ES-CN, ES",
-      "license_code": "cc-by-nc-nd",
-      "license_name": "CC BY-NC-ND",
-      "license_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
-      "obs_url": "https://www.inaturalist.org/observations/420214023",
       "quality_grade": "research"
     }
   ]
