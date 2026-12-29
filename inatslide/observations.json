@@ -1,9 +1,24 @@
 {
-  "last_updated": "2026-12-28T15:29:01.373991",
+  "last_updated": "2026-12-29T14:28:38.484599",
   "source": "iNaturalist",
   "taxon_id": "551307",
   "count": 30,
   "observations": [
+    {
+      "id": 422400424,
+      "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/779041264/large.jpg",
+      "species_common": "Blacktip Reef Shark",
+      "species_scientific": "Carcharhinus melanopterus",
+      "observer": "David White",
+      "observer_login": "davidgwhite",
+      "date": "2026/12/28 4:34 PM",
+      "location": "Port Douglas QLD 4877, Australia",
+      "license_code": "cc-by-nc",
+      "license_name": "CC BY-NC",
+      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "obs_url": "https://www.inaturalist.org/observations/422400424",
+      "quality_grade": "research"
+    },
     {
       "id": 422230611,
       "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/778693008/large.jpg",
@@ -437,21 +452,6 @@
       "license_name": "CC BY-NC",
       "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
       "obs_url": "https://www.inaturalist.org/observations/420590280",
-      "quality_grade": "research"
-    },
-    {
-      "id": 420570981,
-      "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/775292061/large.jpg",
-      "species_common": "Shortfin Mako",
-      "species_scientific": "Isurus oxyrinchus",
-      "observer": "Zach Fratello",
-      "observer_login": "zachfrat",
-      "date": "2026-12-16 15:01:55-08:00",
-      "location": "Location obscured",
-      "license_code": "cc-by-nc",
-      "license_name": "CC BY-NC",
-      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
-      "obs_url": "https://www.inaturalist.org/observations/420570981",
       "quality_grade": "research"
     }
   ]
