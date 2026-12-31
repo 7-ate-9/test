@@ -1,9 +1,39 @@
 {
-  "last_updated": "2026-12-30T13:36:43.385166",
+  "last_updated": "2026-12-31T13:50:42.752458",
   "source": "iNaturalist",
   "taxon_id": "551307",
   "count": 30,
   "observations": [
+    {
+      "id": 422763095,
+      "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/779767276/large.jpg",
+      "species_common": "Typical Wobbegongs",
+      "species_scientific": "Orectolobus",
+      "observer": null,
+      "observer_login": "julzanow",
+      "date": "2026-12-31 18:32:17",
+      "location": "Milly\u2019s Beach",
+      "license_code": "cc-by-nc",
+      "license_name": "CC BY-NC",
+      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "obs_url": "https://www.inaturalist.org/observations/422763095",
+      "quality_grade": "needs_id"
+    },
+    {
+      "id": 422725365,
+      "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/779687248/large.jpg",
+      "species_common": "Zebra Shark",
+      "species_scientific": "Stegostoma tigrinum",
+      "observer": null,
+      "observer_login": "vanessa12345",
+      "date": "2026-12-29T08:30",
+      "location": "Coolangatta, AU",
+      "license_code": "cc-by-nc",
+      "license_name": "CC BY-NC",
+      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "obs_url": "https://www.inaturalist.org/observations/422725365",
+      "quality_grade": "research"
+    },
     {
       "id": 422561346,
       "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/779363776/large.jpg",
@@ -422,36 +452,6 @@
       "license_name": "CC BY-NC-ND",
       "license_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
       "obs_url": "https://www.inaturalist.org/observations/420727914",
-      "quality_grade": "research"
-    },
-    {
-      "id": 420727907,
-      "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/775604332/large.jpg",
-      "species_common": "Angelshark",
-      "species_scientific": "Squatina squatina",
-      "observer": "Dennis Rabeling",
-      "observer_login": "dennisthediver",
-      "date": "2026/12/16 6:44 PM",
-      "location": "Las Palmas, ES-CN, ES",
-      "license_code": "cc-by-nc-nd",
-      "license_name": "CC BY-NC-ND",
-      "license_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
-      "obs_url": "https://www.inaturalist.org/observations/420727907",
-      "quality_grade": "research"
-    },
-    {
-      "id": 420727872,
-      "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/775603839/large.jpg",
-      "species_common": "Angelshark",
-      "species_scientific": "Squatina squatina",
-      "observer": "Dennis Rabeling",
-      "observer_login": "dennisthediver",
-      "date": "2026/12/16 1:07 PM",
-      "location": "Las Palmas, ES-CN, ES",
-      "license_code": "cc-by-nc-nd",
-      "license_name": "CC BY-NC-ND",
-      "license_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
-      "obs_url": "https://www.inaturalist.org/observations/420727872",
       "quality_grade": "research"
     }
   ]
